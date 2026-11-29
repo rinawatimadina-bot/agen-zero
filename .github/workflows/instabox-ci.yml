@@ -1,0 +1,9 @@
+name: Instabox CI
+on: [push, pull_request]
+jobs:
+  test:
+    runs-on: instabox-medium
+    steps:
+      - uses: actions/checkout@v4
+      - name: Run test
+        run: echo "Hello from Instabox"
